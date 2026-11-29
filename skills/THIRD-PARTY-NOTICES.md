@@ -601,7 +601,7 @@ Git path: skills/make-bot-ui
 
 Workspace package: ./packages/mark
 Declared name: mark
-Input SHA-256: c7832540fdfdd79e46ace34bdbb110ae72b54157e8c3b960f9c2bbc8ae0ea33c
+Input SHA-256: 6d5f8e2ca9fb942bf295e246f365190c44c600f0bd6dcb1af55cae6f2fe7338c
 Toolchain: {"limina":"0.5.0","node":"^24.15.0 || >=26.0.0","pnpm":"pnpm@12.18.0","recipe":"skills-local-build-v2","rolldown":"1.3.2","typescript":"6.0.3","yaml":"2.9.1"}
 
 ### LICENSE

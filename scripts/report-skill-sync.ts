@@ -48,7 +48,7 @@ const report = {
   ignored,
   patch: "skills-sync.patch",
   review:
-    "Review the patch, source provenance, and complete license notices before applying. Ignored paths require inspection and are excluded from the patch.",
+    "Review the patch, source provenance, and complete license notices. Ignored paths are excluded from the patch and block automatic commits.",
 };
 writeFileSync(join(output, "report.json"), JSON.stringify(report, null, 2) + "\n");
 const log = join(runnerTemp, "skills-sync.log");
@@ -59,7 +59,7 @@ appendFileSync(
   stepSummary,
   `External skill sync: ${report.sync}. Distribution: ${report.distribution}.\n\n` +
     `Tracked changes: ${report.trackedChanges.length}. New paths: ${untracked.length}. Ignored paths: ${ignored.length}.\n\n` +
-    "Download skills-sync-report to review the patch and provenance. No repository changes are committed or pushed.\n",
+    "Download skills-sync-report to review the patch and provenance.\n",
 );
 if (ignored.length) {
   console.error(
