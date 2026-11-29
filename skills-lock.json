@@ -6,7 +6,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/architect/SKILL.md",
-      "computedHash": "b2c440fa359b72e30115258c62df7c96713dcac1fee0abb9e18033901d8a9982",
+      "computedHash": "54a9011efab913c311ebc54b1ba8f8832c0c36fe4d3d8cd17cf4876ffe7c9b63",
       "installMode": "copy"
     },
     "arena": {
@@ -14,7 +14,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/arena/SKILL.md",
-      "computedHash": "04d30480b2cb26cc5b8909528bd14d94405fa11f0ae603da9b08da79746dbf91",
+      "computedHash": "4c7741116d3cdba8ccc382034743351d2ac98ee28fc7bae54493f704fabedf72",
       "installMode": "copy"
     },
     "automate-me": {
@@ -22,7 +22,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/automate-me/SKILL.md",
-      "computedHash": "33a2a677ebb87109b1c4c34d5b42b35002df78f6be2f07ccc650b5d0fb2efded",
+      "computedHash": "8f8bf9304ca2f664ecaf8c031f31eb13811487f50fab2a4d316cd452ed21ec5d",
       "installMode": "copy"
     },
     "benchmark-checklist": {
@@ -30,7 +30,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/benchmark-checklist/SKILL.md",
-      "computedHash": "adc8a48e433402b97a9b6f9393496ee0c02ae437cfc1aba709411c56fd6fb778",
+      "computedHash": "d4d0364d8919c3b6e6375c0d16e0a7d1dbeb1ef5a00ea828b21b7072180d4a98",
       "installMode": "copy"
     },
     "blast-radius": {
@@ -38,7 +38,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/blast-radius/SKILL.md",
-      "computedHash": "f9ec7353939c4449f2edb1cd195049f477b9ba6c0a869de75c7b440e27295f01",
+      "computedHash": "0757c44120a174426d00dc1d5f30dcc0c69b13e39fa406038b427aad090a915e",
       "installMode": "copy"
     },
     "bro": {
@@ -46,7 +46,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/bro/SKILL.md",
-      "computedHash": "f20a76d629ff552e85205507bcab051cc33667943f2c5bb5879b0475f26c7429",
+      "computedHash": "21e4c97e1caa40e0893625fb330715fd8e50b2983bbda4705e06fed6d111a8ef",
       "installMode": "copy"
     },
     "correct": {
@@ -54,7 +54,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/correct/SKILL.md",
-      "computedHash": "63f55b279f1298d3cabe91999063920cdc2a2f16a671cb8fbd87ddecc7fde216",
+      "computedHash": "0b186b59c59cee41abc67839a426d5b2ca2504746c9ec704d2ce1dd2414818e1",
       "installMode": "copy"
     },
     "create-formal-verification-skill": {
@@ -62,7 +62,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/create-formal-verification-skill/SKILL.md",
-      "computedHash": "c968cb41c00203d7818089ff9356126f0e25aa0d5cb35031206f2558208ddcee",
+      "computedHash": "856ea049e6e5db3a5fbcf797d9d81c852c7f9de0903de0ec802ed70565e923a9",
       "installMode": "copy"
     },
     "create-verification-skill": {
@@ -70,7 +70,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/create-verification-skill/SKILL.md",
-      "computedHash": "da47973dc3b1a1bae6f66d4933e6a233a06b832b963afb8e2cf74465ee09b673",
+      "computedHash": "8922d9f88a8376171d1c267f9a5e39e8e02e645f73db2a47d634d1502e53807b",
       "installMode": "copy"
     },
     "figure-it-out": {
@@ -78,7 +78,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/figure-it-out/SKILL.md",
-      "computedHash": "54d3d1314433e4cc20226e549a00038d1c1f96df162726ddebdac4a4167dbc02",
+      "computedHash": "378e18e2fe2a9f8e119a807a3fd532a9d14b8c1670111486282ec7a92dbefb01",
       "installMode": "copy"
     },
     "how": {
@@ -86,7 +86,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/how/SKILL.md",
-      "computedHash": "397faf7706279220499dd649a110e0055f1665ecab63528f321d231632af17de",
+      "computedHash": "0ac9c6e5c4a04211256cb30dfda2a1ef2516a01c617d026a6ec397ce3a32206b",
       "installMode": "copy"
     },
     "in-your-own-words": {
@@ -94,7 +94,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/in-your-own-words/SKILL.md",
-      "computedHash": "eaacabc9a2c7a1a674334a4e01e5900a6f7a764d405237ce17d4e4200cf528be",
+      "computedHash": "017efd169f3531506fe94b9d867ebfe7ffbca3674f1e380cb45e09155064b7da",
       "installMode": "copy"
     },
     "interrogate": {
@@ -102,7 +102,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/interrogate/SKILL.md",
-      "computedHash": "20ae3427594fc8e8848558f4c093d619b547e8c166833ac9cb2cba58dfaa14e4",
+      "computedHash": "c8542aad6072ba52ddbdec80ce7d5cf343c159a85e2a9cbad98180e0ec09463a",
       "installMode": "copy"
     },
     "ketchup": {
@@ -110,7 +110,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/ketchup/SKILL.md",
-      "computedHash": "941efb16e1d167d0edaa10d1e5de1aab538aaeacc6f582898342def73564de93",
+      "computedHash": "1571f974193a6651751dfa5314dedd63166f7d2a1097acf91d5c3f3fb6f80f8a",
       "installMode": "copy"
     },
     "ketchup-video": {
@@ -118,7 +118,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/ketchup-video/SKILL.md",
-      "computedHash": "2cf5134c32cd8dd4d76f4c69bc0fc2036254cd77f6de1b6ec440ce8653fdd6be",
+      "computedHash": "7844503cc1a3b9a4ae4faea1b763baa2e93e6b46b5a683eefad642750a5f9dbf",
       "installMode": "copy"
     },
     "maintain-formal-verification-skill": {
@@ -126,7 +126,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/maintain-formal-verification-skill/SKILL.md",
-      "computedHash": "10c850aa0b1db151e2b196428c0166bebbb0ae307032d71bf1cadc82eb93e669",
+      "computedHash": "b981ab979162b8c859b9d37896c8b3a43964830c838ddb526eca020a436c845f",
       "installMode": "copy"
     },
     "maintain-verification-skill": {
@@ -134,7 +134,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/maintain-verification-skill/SKILL.md",
-      "computedHash": "03574dc3f5ef792f80a6769cf84ff770eb44c2589df27a25826a2799bfb87dd5",
+      "computedHash": "da23f8f80fb3730279fcc332fd9c30327f28889ee7bc71391b9dcaccf77f04bd",
       "installMode": "copy"
     },
     "make-bot-ui": {
@@ -142,7 +142,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/make-bot-ui/SKILL.md",
-      "computedHash": "8f32748333369065a97d536e463ffbf40c6c908c32ad3ac342f8337fdef45914",
+      "computedHash": "fc98c1c85272f03ef9f5d376915a2fbd85cd760e99f69f5d55e9fdad4a77a777",
       "installMode": "copy"
     },
     "mark": {
@@ -156,7 +156,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/no-comments/SKILL.md",
-      "computedHash": "1593b08429d49665bdf53339a64f4e72c50a6963be4fc43b2db4bf22194e11c7",
+      "computedHash": "db76bb1fb48014940b1f21d042077e85e0b317427e8184306b224414bd258c98",
       "installMode": "copy"
     },
     "poteto-help": {
@@ -164,7 +164,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/poteto-help/SKILL.md",
-      "computedHash": "5007ff6fad0155881381638fd1f6fad71ebee3c970356be9a3f8384a6116b555",
+      "computedHash": "257b1c9dec99be51bba74dddc986955d318695db2f9e6c579cf25b66fcf7d43b",
       "installMode": "copy"
     },
     "poteto-mode": {
@@ -172,7 +172,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/poteto-mode/SKILL.md",
-      "computedHash": "57ca27cfd1e5b39a8e5699e27412f1baaee5d81f515286487bc2895178e722af",
+      "computedHash": "6ace468621316e37dd358d69839fe7f77f210ca5a94ed5dd0ad615c15a654247",
       "installMode": "copy"
     },
     "principle-attack-the-premise": {
@@ -180,7 +180,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-attack-the-premise/SKILL.md",
-      "computedHash": "1c60462f3a3ea72bca5383137ec261feae13cbac8c2d68c65188c710d08d63f8",
+      "computedHash": "8247607eddf184e93da04d666131c069ab64ae58c5b439d66533d2e0cd23b716",
       "installMode": "copy"
     },
     "principle-boundary-discipline": {
@@ -188,7 +188,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-boundary-discipline/SKILL.md",
-      "computedHash": "a71373be3a3262d674bc2072f04163be9e1c2c87771068bfd027f757266facee",
+      "computedHash": "883ae4cd417f71a921fad3c97d43ee300c8fdc21e7b2ac93fca5d6ebf8dd88cb",
       "installMode": "copy"
     },
     "principle-build-the-lever": {
@@ -196,7 +196,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-build-the-lever/SKILL.md",
-      "computedHash": "c57e1d33f94e632e538d890ededbd9bc78a11677334211d85922ee86ba352f36",
+      "computedHash": "99da553452c76126b2041e4cce3c2210a3c913d44303dbfc23a4debaf9450dab",
       "installMode": "copy"
     },
     "principle-encode-lessons-in-structure": {
@@ -204,7 +204,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-encode-lessons-in-structure/SKILL.md",
-      "computedHash": "164c25e039539bc5cc04f109f3596d723e40c68f9745cd35129b34d4fe3e706e",
+      "computedHash": "1f4ea0f830c5730c0516017dafdebe76d3f8dcff5534d3c80ee3bf9dbf7b73e6",
       "installMode": "copy"
     },
     "principle-exhaust-the-design-space": {
@@ -212,7 +212,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-exhaust-the-design-space/SKILL.md",
-      "computedHash": "223970dbf26021ca33726e793017dbbeac919edfbd6873d5e9d5eff2babb9bec",
+      "computedHash": "e9d7f5020b9ef9325f52b866d8d944741732ffe9c08f5b606ea6d0ad9e256755",
       "installMode": "copy"
     },
     "principle-experience-first": {
@@ -220,7 +220,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-experience-first/SKILL.md",
-      "computedHash": "7e4608c81af0efa3aaa472ae90d6bb790db47d4678419f0fdda75f81f451a520",
+      "computedHash": "977d921716ca2e556386e6bfc3da284588ba9f294578b931a51c1eb932e49b6e",
       "installMode": "copy"
     },
     "principle-explain-the-number": {
@@ -228,7 +228,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-explain-the-number/SKILL.md",
-      "computedHash": "12bf1fd4f702f425991e6c8f321d9481f7df1d41c6e9768c4ee94b9e8b6a11a7",
+      "computedHash": "2dbbf3295e8882b8f52c33a762dd595e12839f63e95bf2135ba54c33de7d0626",
       "installMode": "copy"
     },
     "principle-fix-root-causes": {
@@ -236,7 +236,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-fix-root-causes/SKILL.md",
-      "computedHash": "caa4470c10bb7e5c58fac5da77154c5536a89e4549e292f8ecff8ac61b2b4546",
+      "computedHash": "b73f073ddf94b8a98da7dd968f9b5125511da1df989d83a8a4c8d1df5de4c7c8",
       "installMode": "copy"
     },
     "principle-foundational-thinking": {
@@ -244,7 +244,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-foundational-thinking/SKILL.md",
-      "computedHash": "c5428edcaddf914cac196eb49fb4f344103b1feef9eb9ba315213cf128727b2a",
+      "computedHash": "2e616d5629d78c5d2b6bcd1a34f0ce0db889f412bd8dc60fe169624e4c857d0f",
       "installMode": "copy"
     },
     "principle-guard-the-context-window": {
@@ -252,7 +252,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-guard-the-context-window/SKILL.md",
-      "computedHash": "d0b6808ab070ab9d020c718687d3f96324833144537d1e635762c90861fe8821",
+      "computedHash": "cdbffed62d6e1d53104873fca051b27239baa9b03dbc5334cc3e72ea83760f83",
       "installMode": "copy"
     },
     "principle-laziness-protocol": {
@@ -260,7 +260,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-laziness-protocol/SKILL.md",
-      "computedHash": "23fb5314b8b2bfb6c2b783892e791aca6c59c69313b714eecc11704e4a2d38cb",
+      "computedHash": "6decee2b4379c11a39642b0217ebbb530b991cac0dddadf64bdb6d6f0d0aeb1e",
       "installMode": "copy"
     },
     "principle-make-operations-idempotent": {
@@ -268,7 +268,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-make-operations-idempotent/SKILL.md",
-      "computedHash": "bd489510037de30e8b5924bc3eb60fd93f65621992295698ac9e7bea3f4e68b9",
+      "computedHash": "7fc3f1a379e45bb75cbc39c3a7376c79b01623ab66c5cddfc69dc3aa0f0b9449",
       "installMode": "copy"
     },
     "principle-migrate-callers-then-delete-legacy-apis": {
@@ -276,7 +276,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
-      "computedHash": "23afe0ad1c7daa04d8dd306be2f132809dfb18fa7b783d85f749fe83b71d8784",
+      "computedHash": "426dc3bd9aa16f230435917c9c18f2f807f42690eb399ddbc8fcdac379d94e46",
       "installMode": "copy"
     },
     "principle-minimize-reader-load": {
@@ -284,7 +284,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-minimize-reader-load/SKILL.md",
-      "computedHash": "97f5f52cf69ce89e0fb1fc9c1e150cf2e7cb75fe6e48b1bee29d62d253bccfed",
+      "computedHash": "3ce5f30b3fd0f468f3942a8ddd4adfa5a95a966fd3f00947cc88a0ffb514b905",
       "installMode": "copy"
     },
     "principle-model-the-domain": {
@@ -292,7 +292,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-model-the-domain/SKILL.md",
-      "computedHash": "a9c5c59b7a3a4f9b60c1b462ebedad84c26c6cf3848af995269dc8eae7391157",
+      "computedHash": "da6249b9bbeeab1cd3121a3e9da93afad78df31f19c0269e937b7a1df09eda06",
       "installMode": "copy"
     },
     "principle-never-block-on-the-human": {
@@ -300,7 +300,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-never-block-on-the-human/SKILL.md",
-      "computedHash": "ab707816f6a0d48148bff1d7e27c56d76b23ef77fe642c094fbb7812e00474d7",
+      "computedHash": "cd7629eb704fa2498cf0571e58d00a74539bfe823a438995e06d67ff05ef497c",
       "installMode": "copy"
     },
     "principle-outcome-oriented-execution": {
@@ -308,7 +308,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-outcome-oriented-execution/SKILL.md",
-      "computedHash": "684e3f3887348aed42daa9e51cee47009c84187569c55f3365d16cfef070ff24",
+      "computedHash": "60f6d1a8cd883552300e0a09082b0994384f20cbcc8c9fbf2ccbc0b778e244ea",
       "installMode": "copy"
     },
     "principle-prove-it-works": {
@@ -316,7 +316,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-prove-it-works/SKILL.md",
-      "computedHash": "e1903c637f60b63a8ded3ca9ec60d132190f0473085581be7fcf1fb8cb18bb49",
+      "computedHash": "6b8cb78358692d4a89ed278de466e590fb22511c4df1fb4b88b1c59a3d3be54f",
       "installMode": "copy"
     },
     "principle-redesign-from-first-principles": {
@@ -324,7 +324,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-redesign-from-first-principles/SKILL.md",
-      "computedHash": "c6b2348402c9c1a4d3b43ab695ad8dbb6a92b19e02e08f6395146ab9b1b61ce9",
+      "computedHash": "3f6927dca31ead47a61063ad096d984095db9501b97c86aa5d0c84dff0cc6ed4",
       "installMode": "copy"
     },
     "principle-separate-before-serializing-shared-state": {
@@ -332,7 +332,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
-      "computedHash": "7be23154bac7c6858b373fb5525e847028c06487a91f502ad8a9ac96b9d5b408",
+      "computedHash": "d21d58ca23ca837ef94f93c6d0d7d6647495c680afad0fc05a03d950b1845885",
       "installMode": "copy"
     },
     "principle-sequence-verifiable-units": {
@@ -340,7 +340,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-sequence-verifiable-units/SKILL.md",
-      "computedHash": "a42555063ab83a206c893b22ccbb2b5aed20a3d10dc770d0d99801525d15012b",
+      "computedHash": "a45fa592a4871e33c097be8c062ce1e895ea4905b9ed889e7d3717e970a497b2",
       "installMode": "copy"
     },
     "principle-subtract-before-you-add": {
@@ -348,7 +348,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-subtract-before-you-add/SKILL.md",
-      "computedHash": "97e61b7e5e8fa4aa1673b1d1d3a5508f5f36cc2f888866caf68992469569171e",
+      "computedHash": "a8a3552d69233ac81f89d6e23a5d41fc8e5aaf9f9340fd97f18cb62536b4725c",
       "installMode": "copy"
     },
     "principle-test-behavior-not-implementation": {
@@ -356,7 +356,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-test-behavior-not-implementation/SKILL.md",
-      "computedHash": "b93367ed8c011dcdff2af67197a669d6b2270972f5a2c606d4fd7c6188752417",
+      "computedHash": "0b436fc397a24b127e26f9db296517f1fd5c2d4ee110dcead633b52f78ef2254",
       "installMode": "copy"
     },
     "principle-type-system-discipline": {
@@ -364,7 +364,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/principle-type-system-discipline/SKILL.md",
-      "computedHash": "ea9703ceec880ec704b84afcc218c112850f96ceec6908fd71b436402f317f98",
+      "computedHash": "5fb7002fbacc549dfca0e7bc86f37d09dd6976f79ac2999b69fdb06f7fdcb9d4",
       "installMode": "copy"
     },
     "recall": {
@@ -372,7 +372,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/recall/SKILL.md",
-      "computedHash": "b09636811fad8601b2c3caf6640a4c53dfa6d1cacf1475264bf84f204484367b",
+      "computedHash": "3f067e412454d379df323d53beea917d87def76e273ed852f47d4ed780a9f3ec",
       "installMode": "copy"
     },
     "reflect": {
@@ -380,7 +380,15 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/reflect/SKILL.md",
-      "computedHash": "800a0326be388647cde2541aca529ab3c1fe0dff968d0467684a26ba79ce5693",
+      "computedHash": "300078c383d29d2217cb298c09c51d45bebafb6c0dff6f874eaebc43891e2d1c",
+      "installMode": "copy"
+    },
+    "reframe": {
+      "source": "backnotprop/pstack",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/reframe/SKILL.md",
+      "computedHash": "0279e43151b01cba78028639d9333d82c6f84c19ae211c2e80076f87f493516c",
       "installMode": "copy"
     },
     "setup-pstack": {
@@ -396,7 +404,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/sharpen/SKILL.md",
-      "computedHash": "27a8957e6dbd9c1f50228592b1aa1ef5598aef14d4c2047213a740ecdbfc217f",
+      "computedHash": "242229b951432870ae909a52dabefd5114573f33ff6dd027b3aae632a8594969",
       "installMode": "copy"
     },
     "show-me-your-work": {
@@ -404,7 +412,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/show-me-your-work/SKILL.md",
-      "computedHash": "ec213956e5cb2f5f6f5d814c943d83e4fd8d865417d44acfba9355a2e2e1a192",
+      "computedHash": "f0d5b81697da7dd65c5ba90a1c4cbfce8f0549f052b7350ec57e39f5e7e680f9",
       "installMode": "copy"
     },
     "statechart": {
@@ -412,7 +420,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/statechart/SKILL.md",
-      "computedHash": "de0a8e06da9498ec8c0c4501c904a96ecdc7af9cc201156d1758d05cdd8ade9d",
+      "computedHash": "661ea54877487ec55af632e1cf87bb2593779790a4aeef7663c3a667a54ae6de",
       "installMode": "copy"
     },
     "swarm": {
@@ -420,7 +428,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/swarm/SKILL.md",
-      "computedHash": "95fef6fb4f6b3300076fd6d0b9807895694ef7039c033368280997309e9d4305",
+      "computedHash": "048d35b41053860ba73ad6e28349c3d4ed488d118f1e2f5c42d5795b98e09dc5",
       "installMode": "copy"
     },
     "tdd": {
@@ -428,7 +436,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/tdd/SKILL.md",
-      "computedHash": "c88ebf09cd7df89476eca9afb62748d73ca00346cfb044852c0bbb4066e78e27",
+      "computedHash": "83c8ff243380c44fc9556548553a4d87ab49af28e5eb1463a7c0d5aec24f3d04",
       "installMode": "copy"
     },
     "teach": {
@@ -436,7 +444,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/teach/SKILL.md",
-      "computedHash": "94896cc672bd5e849e2da0708abd9b89a6b15d4c525e106cb1a84d741ddaf2f9",
+      "computedHash": "1e6a792c0b5792eb8f0479bc3e7f78d93744c8952eb1f1d9433ea73ce2175a9e",
       "installMode": "copy"
     },
     "technical-writing": {
@@ -444,7 +452,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/technical-writing/SKILL.md",
-      "computedHash": "a073968ea82cfed3e31be2403ff824783d4a342b2fac551532df0d6c76f51af1",
+      "computedHash": "ebeec7ee6cb38d76fa458ebbb22920e8e1119b163432370bf7c7cd74006c5495",
       "installMode": "copy"
     },
     "typescript-best-practices": {
@@ -452,7 +460,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/typescript-best-practices/SKILL.md",
-      "computedHash": "fb35e49d1b6a48fa42d81fff0e4e9834b8f98e0ebcf188203680f1f4265df690",
+      "computedHash": "564c9de7156671d091801311af1bff19dabdcac091d1b159a1a82b8f2f5712d6",
       "installMode": "copy"
     },
     "unslop": {
@@ -460,7 +468,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/unslop/SKILL.md",
-      "computedHash": "4bbcb6719a8f0f6f7fb46752e1c360791d7758a837708e300a06fc7d6907938c",
+      "computedHash": "16b4c6af803d25028b40af775bc42a1c9ce85c741c7d117054c781f8e40d6f47",
       "installMode": "copy"
     },
     "why": {
@@ -468,7 +476,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/why/SKILL.md",
-      "computedHash": "2050d10fff1d0fa6e19c0a96552a641af6a24f012614955a6dcf3763bf54ac3c",
+      "computedHash": "74808a284f2e6116721fb43aeb99ab61179291c517f07fb3282107c5be0591c5",
       "installMode": "copy"
     }
   },
@@ -496,13 +504,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/architect"
         },
-        "installedDigest": "e2983c6182573485f051c0ba0fe12809611aa6ba66ffbf3b307e60f26e2b5ddf",
-        "treeHash": "e2983c6182573485f051c0ba0fe12809611aa6ba66ffbf3b307e60f26e2b5ddf",
-        "sdkRecordHash": "f54536cc78d60ab2fcc6cce5b7109ca46dc84ee09bf7a25ef0d0888c846f5d48",
+        "installedDigest": "023797e101d32562dae06d6b9394ae9f87d7120137d99782c296a44130c8fa04",
+        "treeHash": "023797e101d32562dae06d6b9394ae9f87d7120137d99782c296a44130c8fa04",
+        "sdkRecordHash": "f128a703ab618c83244f6f8a19bfd9e005ea50f043d257976bb4df96cd5ea8c3",
         "notices": [
           {
             "path": "LICENSE",
@@ -523,13 +531,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/arena"
         },
-        "installedDigest": "bc1fd28721726f7bc62b0302210e6d822e978cee55a4af1f3b078869ed45e651",
-        "treeHash": "bc1fd28721726f7bc62b0302210e6d822e978cee55a4af1f3b078869ed45e651",
-        "sdkRecordHash": "712dd29707367f9309456dcbf39c16e9a6da95bc2fd388b40fec917600ced45a",
+        "installedDigest": "8a3b12cfb1e02b06e46c162fe31e389ffe2f13dd5447d548dc84dca9c94e0b54",
+        "treeHash": "8a3b12cfb1e02b06e46c162fe31e389ffe2f13dd5447d548dc84dca9c94e0b54",
+        "sdkRecordHash": "e4665a59fa806d249dc94ceed9f0db917c3971510be108a21a78e3ed6c84d989",
         "notices": [
           {
             "path": "LICENSE",
@@ -550,13 +558,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/automate-me"
         },
-        "installedDigest": "25b24e8b98170eecb2acfbd1070d2faf66ddbd9846eea21b515543b0f474c4ed",
-        "treeHash": "25b24e8b98170eecb2acfbd1070d2faf66ddbd9846eea21b515543b0f474c4ed",
-        "sdkRecordHash": "ddf576087c36257511a9bc7ae82bb9a692fc07e3ac9d88cecb7849d9f0ebfe51",
+        "installedDigest": "e35c3797f4a59ac67f2748def1f57869031caea46d735155000e59f9f8210145",
+        "treeHash": "e35c3797f4a59ac67f2748def1f57869031caea46d735155000e59f9f8210145",
+        "sdkRecordHash": "e78f51a3b239758c1fdee1d8b3bab6fd73a22c4beea2f2de58c7e9d51a8241c1",
         "notices": [
           {
             "path": "LICENSE",
@@ -577,13 +585,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/benchmark-checklist"
         },
-        "installedDigest": "d79ce77d147584aacff061802c36d5294935de21f89741a5e4a449253b071c3f",
-        "treeHash": "d79ce77d147584aacff061802c36d5294935de21f89741a5e4a449253b071c3f",
-        "sdkRecordHash": "c3e1517a13ddb5a91da17e5a0563cbc915a543d7e7bc8b00d34b539ec3932e47",
+        "installedDigest": "2b3b6cda7cbf3b6a4544e0dc3801f908553ca8e9ac5cce970e3574427b7ce033",
+        "treeHash": "2b3b6cda7cbf3b6a4544e0dc3801f908553ca8e9ac5cce970e3574427b7ce033",
+        "sdkRecordHash": "ec9745337474386c49d0fb55e8a2b5992b5ac723eee443258d5309ff5da9a954",
         "notices": [
           {
             "path": "LICENSE",
@@ -604,13 +612,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/blast-radius"
         },
-        "installedDigest": "dac5740ed00079b2e865381299496dd56d741e6606e6db9bf6bdab615ede7856",
-        "treeHash": "dac5740ed00079b2e865381299496dd56d741e6606e6db9bf6bdab615ede7856",
-        "sdkRecordHash": "3850abb871d8b0c0d3320ea6d9a877bad86f0f0c3ad3ea661f6f5fab3b14d870",
+        "installedDigest": "b0367e4daab7ffbaa12380e1ce57dbb9e57617aa1badab475efbe86a2b6c5041",
+        "treeHash": "b0367e4daab7ffbaa12380e1ce57dbb9e57617aa1badab475efbe86a2b6c5041",
+        "sdkRecordHash": "451b4caab045735fa04e44cefa88b7af4ea7889befc1f45fa0f0ef3f6bcb53f2",
         "notices": [
           {
             "path": "LICENSE",
@@ -631,13 +639,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/bro"
         },
-        "installedDigest": "5f6bfbecbb171fc9d8c518d3ffb1ae16005275d181412b19dab5dfd6ca54c4b2",
-        "treeHash": "5f6bfbecbb171fc9d8c518d3ffb1ae16005275d181412b19dab5dfd6ca54c4b2",
-        "sdkRecordHash": "d77fd7fc617f4f1b55c4d75a866abd89e432edf46518eee5d2cfd31003bbbcba",
+        "installedDigest": "c17fb939ffae99d95ecec541abec2db040725d36b48a2baface0edd99bb3b4e6",
+        "treeHash": "c17fb939ffae99d95ecec541abec2db040725d36b48a2baface0edd99bb3b4e6",
+        "sdkRecordHash": "4900d150b8360316a02f63fa1f5dfa1484c80e6b7a909c7157916e2c9ed5ae90",
         "notices": [
           {
             "path": "LICENSE",
@@ -658,13 +666,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/correct"
         },
-        "installedDigest": "29d79815ac7c26b3e75f95e80b0cb904dc274432a50627a55718fb31682653d1",
-        "treeHash": "29d79815ac7c26b3e75f95e80b0cb904dc274432a50627a55718fb31682653d1",
-        "sdkRecordHash": "3c2082d17c68bb3923695b650395c8c2aac3fa9884180cd419cac2c30c39306b",
+        "installedDigest": "288691bdf269ce7dd126263ca23c889b1f69962232013eeb13ef19f92186e29b",
+        "treeHash": "288691bdf269ce7dd126263ca23c889b1f69962232013eeb13ef19f92186e29b",
+        "sdkRecordHash": "5ce48bddffe0c24e86fca41b03a8cb32542005bb433c3a71581ffd9d38332706",
         "notices": [
           {
             "path": "LICENSE",
@@ -685,13 +693,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/create-formal-verification-skill"
         },
-        "installedDigest": "dfe418d59ebeb25b7c81dab2938c4a6400a7a499fea49099a736500e68e4d440",
-        "treeHash": "dfe418d59ebeb25b7c81dab2938c4a6400a7a499fea49099a736500e68e4d440",
-        "sdkRecordHash": "049065548fb5386f79cb62d41e2c90a0062dec4d7cfdc80f7e1c146eb2c06f1d",
+        "installedDigest": "c8afd7b770d3774a47a09583cb6a512e03b16b85c1887848e71bf019684b10cc",
+        "treeHash": "c8afd7b770d3774a47a09583cb6a512e03b16b85c1887848e71bf019684b10cc",
+        "sdkRecordHash": "0340b4d74cac86801d51698736ab03b0a0a0a3e0479eca1e656c549628839a1e",
         "notices": [
           {
             "path": "LICENSE",
@@ -712,13 +720,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/create-verification-skill"
         },
-        "installedDigest": "07aacb464ac04d97dc1045596378a5cdc474de2c58dc0f28d24d5b3610beede9",
-        "treeHash": "07aacb464ac04d97dc1045596378a5cdc474de2c58dc0f28d24d5b3610beede9",
-        "sdkRecordHash": "d8732cee4b700985fa781539cb56cd9eede13c061e51a46bc401b9139f7fa451",
+        "installedDigest": "b93d3e80b0af4173178bbd3b942c56e50a64061979254c99fd83626af6b6eff0",
+        "treeHash": "b93d3e80b0af4173178bbd3b942c56e50a64061979254c99fd83626af6b6eff0",
+        "sdkRecordHash": "c2ab6092d90d3074228af45a6a244612b4c6a0abb7dd44bee25f89d2ee45f41d",
         "notices": [
           {
             "path": "LICENSE",
@@ -739,13 +747,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/figure-it-out"
         },
-        "installedDigest": "89430cc81a434df51761d7b190620c99429bd6538d6f12bbd9c05b92b6885312",
-        "treeHash": "89430cc81a434df51761d7b190620c99429bd6538d6f12bbd9c05b92b6885312",
-        "sdkRecordHash": "4d0775dbc8e7427d4b9df93680d83e213db775efa47cccfef85bee6d7310f213",
+        "installedDigest": "718768585efc45fc01666311125d29c4d6da36d59d57372348c51615271d204e",
+        "treeHash": "718768585efc45fc01666311125d29c4d6da36d59d57372348c51615271d204e",
+        "sdkRecordHash": "18edc1c95b66165bf28a9bd76e5d655ff3383f33a7362608953070874fb724a2",
         "notices": [
           {
             "path": "LICENSE",
@@ -766,13 +774,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/how"
         },
-        "installedDigest": "3df5e456991195a32e869f91d40e5ff29a8ac9d6ce5353e1732d1dac532031b5",
-        "treeHash": "3df5e456991195a32e869f91d40e5ff29a8ac9d6ce5353e1732d1dac532031b5",
-        "sdkRecordHash": "4a1f6a4d0eef12109cba0156eca71a0737d384c43a0e53401e9b9a7a8e6a3562",
+        "installedDigest": "86ac6ebded5a85b7b491f32c471b87ab97f5c29fa996d512d5f2d366c9172781",
+        "treeHash": "86ac6ebded5a85b7b491f32c471b87ab97f5c29fa996d512d5f2d366c9172781",
+        "sdkRecordHash": "a36fe927703627bdc1fc888a705d345f21345f2c475467e0f867cc77577003be",
         "notices": [
           {
             "path": "LICENSE",
@@ -793,13 +801,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/in-your-own-words"
         },
-        "installedDigest": "a5f0a5245081ea9b82c93343e834537a90c6ee46b06cff929ae3b7f73d586acf",
-        "treeHash": "a5f0a5245081ea9b82c93343e834537a90c6ee46b06cff929ae3b7f73d586acf",
-        "sdkRecordHash": "9aa691f8a597cbeeeb1ade5cbbf7a83a4a37190e8bdd0a82942f32912b423837",
+        "installedDigest": "f94c098d947f3aba2cbfa05666a9047ac8a9cdfdb4b2083e9af44311a0cea188",
+        "treeHash": "f94c098d947f3aba2cbfa05666a9047ac8a9cdfdb4b2083e9af44311a0cea188",
+        "sdkRecordHash": "53f18575d15b09503366a1548714dafce8a4b01b63ab1ee38d76685186b829d5",
         "notices": [
           {
             "path": "LICENSE",
@@ -820,13 +828,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/interrogate"
         },
-        "installedDigest": "6ae9aa398268b8a93e206fe60fa74fb9486bd0150763e6762205ef4243120baa",
-        "treeHash": "6ae9aa398268b8a93e206fe60fa74fb9486bd0150763e6762205ef4243120baa",
-        "sdkRecordHash": "44a709b0cddf59ed9077f54e2c98a5503eb3805e0cd928135a159b725cbde46a",
+        "installedDigest": "e76c2ca3dc8c4879d51590097abcdd3fd26ddb214d787910318b7cc732f850ed",
+        "treeHash": "e76c2ca3dc8c4879d51590097abcdd3fd26ddb214d787910318b7cc732f850ed",
+        "sdkRecordHash": "741bea9b031ef212bbf5d5eff7800d4b78ad69398c0c0878aa68810cd3c7a484",
         "notices": [
           {
             "path": "LICENSE",
@@ -847,13 +855,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/ketchup"
         },
-        "installedDigest": "17b384ff5e7b93a3be74378a7f1d5541d951bd431d77f65a7bd07701b1eda212",
-        "treeHash": "17b384ff5e7b93a3be74378a7f1d5541d951bd431d77f65a7bd07701b1eda212",
-        "sdkRecordHash": "4bac7afe127be14cd1f2ba398fc6c9418bd43194685e034be8813d016c11b1bd",
+        "installedDigest": "1a4f59563c174159ed2f2e8edf125be9e6ba2380fc3051cd1535d80a59d5ab7a",
+        "treeHash": "1a4f59563c174159ed2f2e8edf125be9e6ba2380fc3051cd1535d80a59d5ab7a",
+        "sdkRecordHash": "5a19a9233ae00e931b0080eee7150e42ccd3c119988c67d506819be6c4cb798b",
         "notices": [
           {
             "path": "LICENSE",
@@ -874,13 +882,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/ketchup-video"
         },
-        "installedDigest": "31910b3f5a7e72da3fab9e79565b1f8a4080626ed5ab4972c1015630a538cfa0",
-        "treeHash": "31910b3f5a7e72da3fab9e79565b1f8a4080626ed5ab4972c1015630a538cfa0",
-        "sdkRecordHash": "7828af00a921f7fe7e82c0bb2b75bdf2fdfe50dd71cd2ab5cb430793146146da",
+        "installedDigest": "1d0da7a878f13d23a3057b5d8b8c3d2b8b8a3d8781fb4ee561d15e9062aecf7f",
+        "treeHash": "1d0da7a878f13d23a3057b5d8b8c3d2b8b8a3d8781fb4ee561d15e9062aecf7f",
+        "sdkRecordHash": "d75b6b95e06355b5684c73441e22d050e60505c7ce64cbee613e1afb949e5f8a",
         "notices": [
           {
             "path": "LICENSE",
@@ -901,13 +909,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/maintain-formal-verification-skill"
         },
-        "installedDigest": "63450e2513f2ac2105d855f00548c0e1aaa3c69f9f95b10301740a6fdb9649ce",
-        "treeHash": "63450e2513f2ac2105d855f00548c0e1aaa3c69f9f95b10301740a6fdb9649ce",
-        "sdkRecordHash": "2c46950fd9f5f1d9785df2b70b845bb7cd8530949f508010cd7c18a5b32b78b5",
+        "installedDigest": "b8c478a28611ec0b5e972e47c44a8fc9fae4f8fcaa80a01f7f9deba69e7fa32b",
+        "treeHash": "b8c478a28611ec0b5e972e47c44a8fc9fae4f8fcaa80a01f7f9deba69e7fa32b",
+        "sdkRecordHash": "50a0a7942e247ce5f59396a727b3797415194f7ff0ea040862b72661be7281c7",
         "notices": [
           {
             "path": "LICENSE",
@@ -928,13 +936,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/maintain-verification-skill"
         },
-        "installedDigest": "d46d9fa4c9ca2c0e8924e48852e1985f08f3a0007e952595ead65516334ece23",
-        "treeHash": "d46d9fa4c9ca2c0e8924e48852e1985f08f3a0007e952595ead65516334ece23",
-        "sdkRecordHash": "4c99d1b25cd06db844de73a152273fd09efb8afe9f221b702f156f000f950e57",
+        "installedDigest": "85fb5fdfc84a68c84c4d20f547276bae0d9f7e452ab442d56438ce2b6aef72fe",
+        "treeHash": "85fb5fdfc84a68c84c4d20f547276bae0d9f7e452ab442d56438ce2b6aef72fe",
+        "sdkRecordHash": "6b5866f623ab091125e67a675498bbcb4ff27be9b14b8b24cfcb207818f8a9ee",
         "notices": [
           {
             "path": "LICENSE",
@@ -955,13 +963,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/make-bot-ui"
         },
-        "installedDigest": "eb9c134953fd7952edcda7de04e270ad91c8c274e769aa69dbae4569f2c90027",
-        "treeHash": "eb9c134953fd7952edcda7de04e270ad91c8c274e769aa69dbae4569f2c90027",
-        "sdkRecordHash": "75969046f42f11b1d537f6962920caf30a92e5468ab90cb9a067c632e7455261",
+        "installedDigest": "c85f67a6a553507179966c2bf909787ad8c6a825a65088aa19656e8bd350ebca",
+        "treeHash": "c85f67a6a553507179966c2bf909787ad8c6a825a65088aa19656e8bd350ebca",
+        "sdkRecordHash": "77f749401305b29eb89f842312fcb132f4e33d1f2bc7642c93a5724c67b8d001",
         "notices": [
           {
             "path": "LICENSE",
@@ -1084,13 +1092,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/no-comments"
         },
-        "installedDigest": "4c2a930b7237d8001a7429467cb2d4f5664b1b3b2c022ad7c156888ede7c157d",
-        "treeHash": "4c2a930b7237d8001a7429467cb2d4f5664b1b3b2c022ad7c156888ede7c157d",
-        "sdkRecordHash": "8e9442bf4e3717d2ee233513df1449182ee793faa90eb35912e6d0c0427b7442",
+        "installedDigest": "c313e4486364a520ec9f39dbf7d37a6e0720a8c8412457e770882ee42dfc54f2",
+        "treeHash": "c313e4486364a520ec9f39dbf7d37a6e0720a8c8412457e770882ee42dfc54f2",
+        "sdkRecordHash": "92f94e126a44bf2aba0ab8cc7d93ae451b4cd3aa16f686b7510342b167748d0e",
         "notices": [
           {
             "path": "LICENSE",
@@ -1111,13 +1119,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/poteto-help"
         },
-        "installedDigest": "3ea26176af5cd24c1ed898ef3b9d1befa1648cf3029c12cffff3bd44e6f636d6",
-        "treeHash": "3ea26176af5cd24c1ed898ef3b9d1befa1648cf3029c12cffff3bd44e6f636d6",
-        "sdkRecordHash": "40198d13b19c2435fd4f458120390d103eb34eea10d87021c9af798b981f7423",
+        "installedDigest": "9443fde6112e100eb09af1f572732a42bd2b6861879f02a651220c4d75e5729d",
+        "treeHash": "9443fde6112e100eb09af1f572732a42bd2b6861879f02a651220c4d75e5729d",
+        "sdkRecordHash": "fd0f2b4a067ad619d844f461261931d2039e3455138541ad7bf51bb30977720b",
         "notices": [
           {
             "path": "LICENSE",
@@ -1138,13 +1146,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/poteto-mode"
         },
-        "installedDigest": "43b1c2b98b36ca8bbca5812df8a699879671c497352e75ff8c92a1ed76543483",
-        "treeHash": "79965da809adb0264296be76eb06c7f064b608bf25644e0926fb301adf022721",
-        "sdkRecordHash": "4635c20dc876d173ec03bf89158d9696e118ab8acaa8a9f21be5565d5ae14727",
+        "installedDigest": "078feff03e0d89533bc6b6c9e721010a48ead3b18ab4639f3a3cc0ef4b4cce6d",
+        "treeHash": "aa8329090e4bd37ba3d10636ba96b95823097d132af3be016e2940939bea7383",
+        "sdkRecordHash": "4055f4caba6192dd8c4ac5112a8b9d79f75c36816e151e775162a609ec13f54f",
         "notices": [
           {
             "path": "LICENSE",
@@ -1165,13 +1173,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-attack-the-premise"
         },
-        "installedDigest": "792c6c1510aee684a18ebffbb7d8a2e742dbfa0c896e0902e7c2802b290a4e1c",
-        "treeHash": "792c6c1510aee684a18ebffbb7d8a2e742dbfa0c896e0902e7c2802b290a4e1c",
-        "sdkRecordHash": "bb9f2001094328ae7380cb1624eee77d590aa0a1c5a7d7efff9fa9f64f6c2770",
+        "installedDigest": "f95fcca5d58d173360bfdb9803dd6df25063a09c73738fb31fb3bf4878740e7d",
+        "treeHash": "f95fcca5d58d173360bfdb9803dd6df25063a09c73738fb31fb3bf4878740e7d",
+        "sdkRecordHash": "0fb84bc06e9d23e82cc8559c17f5f984ba0b224fbd87cd2343130700d00813a7",
         "notices": [
           {
             "path": "LICENSE",
@@ -1192,13 +1200,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-boundary-discipline"
         },
-        "installedDigest": "32361b96c051912e28da76b167d1258809d46877abc3e0baa8929fd9ac8006d7",
-        "treeHash": "32361b96c051912e28da76b167d1258809d46877abc3e0baa8929fd9ac8006d7",
-        "sdkRecordHash": "78b0201d51dc9a6752d60460ec6725c251d6f47988bb32f4a3d2c1b9b7a405c2",
+        "installedDigest": "5df42623ceb4f5c8d31c190f2ba9ba5b955e09258d8d51512e8721bab738a205",
+        "treeHash": "5df42623ceb4f5c8d31c190f2ba9ba5b955e09258d8d51512e8721bab738a205",
+        "sdkRecordHash": "4613ecf830eae1021121b7800cf8a782dc0ed36daf780e129aeabf29b6366524",
         "notices": [
           {
             "path": "LICENSE",
@@ -1219,13 +1227,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-build-the-lever"
         },
-        "installedDigest": "4912b3705368d8cf4948a2d3ce90ee5bebe7dfa66222b8487747991e74e31862",
-        "treeHash": "4912b3705368d8cf4948a2d3ce90ee5bebe7dfa66222b8487747991e74e31862",
-        "sdkRecordHash": "8461e252a7edede3755d32d7a67bfc47fec7c5e277b4d6292c4a9c5c20b8ab2f",
+        "installedDigest": "265a2610cd2b1d0bcd4f344003f3a0e10f580835ed172febda908cb984ea8151",
+        "treeHash": "265a2610cd2b1d0bcd4f344003f3a0e10f580835ed172febda908cb984ea8151",
+        "sdkRecordHash": "6f92db032b83874178611d003a3ee9e6e626858c8b937f053108f265e4558936",
         "notices": [
           {
             "path": "LICENSE",
@@ -1246,13 +1254,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-encode-lessons-in-structure"
         },
-        "installedDigest": "8efbea4019ea48d8c1201185dcdcbdeb56a2a5fe93946f837d51dd5c7426eddd",
-        "treeHash": "8efbea4019ea48d8c1201185dcdcbdeb56a2a5fe93946f837d51dd5c7426eddd",
-        "sdkRecordHash": "5303a965f2fec66fa7c8a68b056c9ba769c59d2f162276ab359fac255ae50b25",
+        "installedDigest": "fe4f80fe6d0edbd2df6941a40f0cb36eba06c1176b2ea86736eaf075db51cd31",
+        "treeHash": "fe4f80fe6d0edbd2df6941a40f0cb36eba06c1176b2ea86736eaf075db51cd31",
+        "sdkRecordHash": "79c099aa94a953565c9a7a3c139f6162461c600109c731193efc5ea41f3442ae",
         "notices": [
           {
             "path": "LICENSE",
@@ -1273,13 +1281,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-exhaust-the-design-space"
         },
-        "installedDigest": "d01a7b3ad855dd4a12b4238d402cfadb51e07eaf740e306664a537a2231d65bb",
-        "treeHash": "d01a7b3ad855dd4a12b4238d402cfadb51e07eaf740e306664a537a2231d65bb",
-        "sdkRecordHash": "7064eb01f49040ff0679ff35d6a282c381feb009719586d9b9e23a64f76433a1",
+        "installedDigest": "5250f4c8ad0af25ddb9b84944efd4b84fb296754a44d8171e75d24ac1dd4bab2",
+        "treeHash": "5250f4c8ad0af25ddb9b84944efd4b84fb296754a44d8171e75d24ac1dd4bab2",
+        "sdkRecordHash": "45a4223a9b033599d02be27cec91af6a96e68c8d9f7178cdb113028ad125518c",
         "notices": [
           {
             "path": "LICENSE",
@@ -1300,13 +1308,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-experience-first"
         },
-        "installedDigest": "bd609689524a1d9784a153ae323b210939b9459595523ea9de238b30b233ea74",
-        "treeHash": "bd609689524a1d9784a153ae323b210939b9459595523ea9de238b30b233ea74",
-        "sdkRecordHash": "ee92226e2715ff893d42d9a4f84ae296c87ed8e092ca2fa652c5532dbc09e135",
+        "installedDigest": "3c5171d9236640a827855b8670eff5ff8b6799fbbec57d637a6793dcf1ae1d01",
+        "treeHash": "3c5171d9236640a827855b8670eff5ff8b6799fbbec57d637a6793dcf1ae1d01",
+        "sdkRecordHash": "1b376c872da49b09af5e41d25cd22291cbe9ce2fa7f4b674a8c89e7bb961ade8",
         "notices": [
           {
             "path": "LICENSE",
@@ -1327,13 +1335,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-explain-the-number"
         },
-        "installedDigest": "30f342e5c8606d8f6cb0131d68021147866b0c63b643006e12f3583b761392fd",
-        "treeHash": "30f342e5c8606d8f6cb0131d68021147866b0c63b643006e12f3583b761392fd",
-        "sdkRecordHash": "0f70460b7cb0a8691e8bdecf93a7ca13ee55b6d1dc1bce2432d09e0c442f80d1",
+        "installedDigest": "325d2236882a87ed51a2971de36ffa55ddb32e3dedcc667a878fbfe4a97f2611",
+        "treeHash": "325d2236882a87ed51a2971de36ffa55ddb32e3dedcc667a878fbfe4a97f2611",
+        "sdkRecordHash": "5c84d0535faf8b466e2dade51153b9204c88eb75b5d3d23cfd5afa2adfbd17ed",
         "notices": [
           {
             "path": "LICENSE",
@@ -1354,13 +1362,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-fix-root-causes"
         },
-        "installedDigest": "a622a615f86f1b357c9ec174018e2442ef9cb8dfdc05cf7e9264729d18c998c3",
-        "treeHash": "a622a615f86f1b357c9ec174018e2442ef9cb8dfdc05cf7e9264729d18c998c3",
-        "sdkRecordHash": "1e076a7dd7dadf7b0e8400e43297212ec4ec9ce30bb019284bd36101c9b71fe6",
+        "installedDigest": "52887bb58b842936d50d08bf0fc181896a5302da4887aed08f41c3ce4053fff5",
+        "treeHash": "52887bb58b842936d50d08bf0fc181896a5302da4887aed08f41c3ce4053fff5",
+        "sdkRecordHash": "4bf5930c89f7f6cc33147f21ccdfa2b984a11a6c54a955870be3c28eae3ba7df",
         "notices": [
           {
             "path": "LICENSE",
@@ -1381,13 +1389,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-foundational-thinking"
         },
-        "installedDigest": "956577160a19f9c3c4872a079883ffd161099ed5b1a743e34d722e4349e4d562",
-        "treeHash": "956577160a19f9c3c4872a079883ffd161099ed5b1a743e34d722e4349e4d562",
-        "sdkRecordHash": "4f3d07acf86038031e32673e7c2afe7a58553a1a0e90de2ab766de2fc65dba87",
+        "installedDigest": "b5e52ad3bb864bffe1b5a6a9a9037c6aee540c50ed67138983a66af359cee6b9",
+        "treeHash": "b5e52ad3bb864bffe1b5a6a9a9037c6aee540c50ed67138983a66af359cee6b9",
+        "sdkRecordHash": "7c9cc5c9f3508d818468a65dbe1c6d06459e60dfa0c665fe70b6d2bca9d9b054",
         "notices": [
           {
             "path": "LICENSE",
@@ -1408,13 +1416,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-guard-the-context-window"
         },
-        "installedDigest": "5afaa3d7f866154550e12578b6ecfc0b6858b20a668532c2b682a845715a4b4e",
-        "treeHash": "5afaa3d7f866154550e12578b6ecfc0b6858b20a668532c2b682a845715a4b4e",
-        "sdkRecordHash": "b5bc5ca0241305892a50a10c6c40cf04cfb3fb35faa38d19a3410f7191672953",
+        "installedDigest": "7e21287abd530be731f60a6cac91eb621d17c4a086b0ae93f13bda3ea8034ada",
+        "treeHash": "7e21287abd530be731f60a6cac91eb621d17c4a086b0ae93f13bda3ea8034ada",
+        "sdkRecordHash": "21527ebb8bd643fab9049f3399da92c2db7ff1b7503f1999b6eda6fc7d71d845",
         "notices": [
           {
             "path": "LICENSE",
@@ -1435,13 +1443,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-laziness-protocol"
         },
-        "installedDigest": "d505ec8c4801513583f1171b30871d69032ff0b9911dca99ae3131f79b63d458",
-        "treeHash": "d505ec8c4801513583f1171b30871d69032ff0b9911dca99ae3131f79b63d458",
-        "sdkRecordHash": "72226372aa0b8c456fbe6365d56cda88d318bca570d8e6420d0e1dcc69d767bc",
+        "installedDigest": "53352ec24a0c0666e072522970290b3f01cd0e04ccc4eca059c5e8605abd3549",
+        "treeHash": "53352ec24a0c0666e072522970290b3f01cd0e04ccc4eca059c5e8605abd3549",
+        "sdkRecordHash": "aa316cc4eeec65a978841ea080d7c791aaef236d823eff02bf78411dd74f089b",
         "notices": [
           {
             "path": "LICENSE",
@@ -1462,13 +1470,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-make-operations-idempotent"
         },
-        "installedDigest": "cf5587fd19e31d36469942f81ad66f5ebf046104823674c98136244493070ad9",
-        "treeHash": "cf5587fd19e31d36469942f81ad66f5ebf046104823674c98136244493070ad9",
-        "sdkRecordHash": "c15121cc4935d2a53777ac7c389350df3808d2af615c8513bb7e4d1d090f8d99",
+        "installedDigest": "b3837663d073c1c3918e05075db1808df31334a0f42f9aea0c8ff856ebecad86",
+        "treeHash": "b3837663d073c1c3918e05075db1808df31334a0f42f9aea0c8ff856ebecad86",
+        "sdkRecordHash": "94f062868e8bff38e6e2673bc2d1a2f2d286e52f6e6b7d1c19e25cf1074f211b",
         "notices": [
           {
             "path": "LICENSE",
@@ -1489,13 +1497,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-migrate-callers-then-delete-legacy-apis"
         },
-        "installedDigest": "4d023b77131d3ca29c34c087276c52248cf9b4ef9af68289545e94cfa85db8b9",
-        "treeHash": "4d023b77131d3ca29c34c087276c52248cf9b4ef9af68289545e94cfa85db8b9",
-        "sdkRecordHash": "5d9253ed9895c4782cf90e2293cb44b8b2ee22a24af4315442f2d6a696a70512",
+        "installedDigest": "2cc970515d6daa140cf39ad36be046ed361b56d1fb40238eb416a6c210021deb",
+        "treeHash": "2cc970515d6daa140cf39ad36be046ed361b56d1fb40238eb416a6c210021deb",
+        "sdkRecordHash": "26baa5766a4716fa03712bdb1ea4fa71c85608d5bea6cf17c66cc716e442d5eb",
         "notices": [
           {
             "path": "LICENSE",
@@ -1516,13 +1524,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-minimize-reader-load"
         },
-        "installedDigest": "87044e2df3ad1e67828ec1bf358641e5fd9fd9b53d1d44a2facebb01e8e92085",
-        "treeHash": "87044e2df3ad1e67828ec1bf358641e5fd9fd9b53d1d44a2facebb01e8e92085",
-        "sdkRecordHash": "a03a206ea10905d89450aa6f768408bce542b04c550b5ff08ab934c6b51f45b8",
+        "installedDigest": "f9881d26ac8decb2417a11839165931f851ce1a422b0b6d0dfc325a875702d24",
+        "treeHash": "f9881d26ac8decb2417a11839165931f851ce1a422b0b6d0dfc325a875702d24",
+        "sdkRecordHash": "4843b127f51b4584313d8ef814503ed2c6b88049095073cff9190a42f46b775e",
         "notices": [
           {
             "path": "LICENSE",
@@ -1543,13 +1551,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-model-the-domain"
         },
-        "installedDigest": "834d4803b2cdab2a9b9dc6eef13215093c0931a06372d1f47556114f6f387f5e",
-        "treeHash": "834d4803b2cdab2a9b9dc6eef13215093c0931a06372d1f47556114f6f387f5e",
-        "sdkRecordHash": "6b1ef1cff1496733e97e31e1c4208a156fb45e459de90c4bd2ae6e36fcf72989",
+        "installedDigest": "ebf43a9505edb3d09557c19944ad09c2cebf9ec6cf4ba1c9d0a0c8a6a235adbe",
+        "treeHash": "ebf43a9505edb3d09557c19944ad09c2cebf9ec6cf4ba1c9d0a0c8a6a235adbe",
+        "sdkRecordHash": "e694beb13e1d8bd50a796d651ef7b6ef6ffcd3e1787b26780a2fa385b6b93332",
         "notices": [
           {
             "path": "LICENSE",
@@ -1570,13 +1578,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-never-block-on-the-human"
         },
-        "installedDigest": "2a22ae79d974f2dea52f18c447437538d97509bbfa32ce1066a58a09df3a7c8c",
-        "treeHash": "2a22ae79d974f2dea52f18c447437538d97509bbfa32ce1066a58a09df3a7c8c",
-        "sdkRecordHash": "780417b2a7bd923b7bef044d307a7624b3a7cede7607e416eaef457e37cd5307",
+        "installedDigest": "d3916110ee380f0629e27056deac5d11258a04f3684924a4f900e14cb87b7427",
+        "treeHash": "d3916110ee380f0629e27056deac5d11258a04f3684924a4f900e14cb87b7427",
+        "sdkRecordHash": "6f805302606c2e2b7095a257fb719dc4119f363a04d50b67cc785eaf964e696d",
         "notices": [
           {
             "path": "LICENSE",
@@ -1597,13 +1605,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-outcome-oriented-execution"
         },
-        "installedDigest": "e8361c4bc77780168bd18eb3a1586739e35b49954a3cd72a395b5aac26306478",
-        "treeHash": "e8361c4bc77780168bd18eb3a1586739e35b49954a3cd72a395b5aac26306478",
-        "sdkRecordHash": "b9a731cefed50fc34c1dc9fabb2918689d3e8af65107b67b20e39c2cb2b498da",
+        "installedDigest": "9ba27ae0d95fed535d091eb0bd8819643ca47e349d43d24d0c3edd8000563120",
+        "treeHash": "9ba27ae0d95fed535d091eb0bd8819643ca47e349d43d24d0c3edd8000563120",
+        "sdkRecordHash": "ec199313a3ed1c4b9c1fe488a84db77e0afd2cbeda8b0359e2e5aef093fe965b",
         "notices": [
           {
             "path": "LICENSE",
@@ -1624,13 +1632,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-prove-it-works"
         },
-        "installedDigest": "28e74bc186073242120ff3f8bfd06a8b492f355727ab9f0fc3c6686d24889f27",
-        "treeHash": "28e74bc186073242120ff3f8bfd06a8b492f355727ab9f0fc3c6686d24889f27",
-        "sdkRecordHash": "7ea53221798cf71da408b3826b1eb58b69f6638a801bcf0cf68ebfde045114eb",
+        "installedDigest": "8f58be422d157130541b09156eed32b607f6ab6f0796ea6c7315218e3db1485e",
+        "treeHash": "8f58be422d157130541b09156eed32b607f6ab6f0796ea6c7315218e3db1485e",
+        "sdkRecordHash": "0ea868747006ef50aa77c3e64e2af10498748026cebbe8ea62910f401d9ad660",
         "notices": [
           {
             "path": "LICENSE",
@@ -1651,13 +1659,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-redesign-from-first-principles"
         },
-        "installedDigest": "119fb3384aa384b09b1e2a9cd7caa862549153fc50211398c4121259666facec",
-        "treeHash": "119fb3384aa384b09b1e2a9cd7caa862549153fc50211398c4121259666facec",
-        "sdkRecordHash": "008ad38038c93a5930b3f9e74f726b48ea71db2dc0dd29d00229334cef3d1740",
+        "installedDigest": "b126d8e2a5e5e4ac7bb81e4d9caa57ca77906d2956934804602172c4a5568f78",
+        "treeHash": "b126d8e2a5e5e4ac7bb81e4d9caa57ca77906d2956934804602172c4a5568f78",
+        "sdkRecordHash": "17500487b29fa80d7bfd420b55ae0d3a12bb5c96fb187319ab8e51b5fb3029b0",
         "notices": [
           {
             "path": "LICENSE",
@@ -1678,13 +1686,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-separate-before-serializing-shared-state"
         },
-        "installedDigest": "1ea8e7b0ac2dd0f1daa71600c5d0800984ef4610017f6dc24abd299dbf259117",
-        "treeHash": "1ea8e7b0ac2dd0f1daa71600c5d0800984ef4610017f6dc24abd299dbf259117",
-        "sdkRecordHash": "307d38b538edf5f4366794e2091b16be15ac8a66ce4bed3c3e7c064a1f66c03e",
+        "installedDigest": "1818d4e98fab5993392bedc974830b17d9dc20e897e18f45e31212a896f0ec53",
+        "treeHash": "1818d4e98fab5993392bedc974830b17d9dc20e897e18f45e31212a896f0ec53",
+        "sdkRecordHash": "f677549bf9927cb120b85121e6c3b4e0538794be33f08a592213a7ffb6cd9a22",
         "notices": [
           {
             "path": "LICENSE",
@@ -1705,13 +1713,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-sequence-verifiable-units"
         },
-        "installedDigest": "0b4132ad4c493224df2a334c16811c1ce96577f083428644594d56084e457d65",
-        "treeHash": "0b4132ad4c493224df2a334c16811c1ce96577f083428644594d56084e457d65",
-        "sdkRecordHash": "44774d555a8a19fa3cc1d09b64c5a0382262a76a73da32ee2a72d01f2e3bf161",
+        "installedDigest": "b7add25b39a497fb0f3ee4b93c3ab772b1a5b5d1cf460e148ffbf4e875d12168",
+        "treeHash": "b7add25b39a497fb0f3ee4b93c3ab772b1a5b5d1cf460e148ffbf4e875d12168",
+        "sdkRecordHash": "75d5efd8083ec568ccae509c33c5d1badef9e67f541c61a69a2bb63d8434d0b7",
         "notices": [
           {
             "path": "LICENSE",
@@ -1732,13 +1740,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-subtract-before-you-add"
         },
-        "installedDigest": "c7f13c4ba5e3c2d7d10a684dde2808b36e942fe71714bed458b1ae20cca15202",
-        "treeHash": "c7f13c4ba5e3c2d7d10a684dde2808b36e942fe71714bed458b1ae20cca15202",
-        "sdkRecordHash": "98ef85714ac3b5fb6941e5306bc39d15462b80241e446fce06e178d729a8751b",
+        "installedDigest": "e87c40aa943410528ea5b8e2473c1a902afb216e5b47b2f786ac5d0ecf283ae4",
+        "treeHash": "e87c40aa943410528ea5b8e2473c1a902afb216e5b47b2f786ac5d0ecf283ae4",
+        "sdkRecordHash": "2eee25a7c76d3300bb16548a539f135eecf5523822a210e3855211959d381967",
         "notices": [
           {
             "path": "LICENSE",
@@ -1759,13 +1767,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-test-behavior-not-implementation"
         },
-        "installedDigest": "07b43e6af6adccc31864b19ca3a4716539b07e1a25f4c245acc7767048bdefda",
-        "treeHash": "07b43e6af6adccc31864b19ca3a4716539b07e1a25f4c245acc7767048bdefda",
-        "sdkRecordHash": "aa7a5735e66d62efd086e1e630da053e8d853b68441d0d7c526073a8a57acf9d",
+        "installedDigest": "d20d1060384c3ed166e49f77b34ae4662b592fec1dafecda73432dad3fc68626",
+        "treeHash": "d20d1060384c3ed166e49f77b34ae4662b592fec1dafecda73432dad3fc68626",
+        "sdkRecordHash": "d37d4115db12825b2f868ce0bb53174e59f224c23dff651aaf1d195537ca2edc",
         "notices": [
           {
             "path": "LICENSE",
@@ -1786,13 +1794,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/principle-type-system-discipline"
         },
-        "installedDigest": "33a78aea20c55a78bfaf1ed2c03c5f08661334801ee1c1fd22b5ab02e9447314",
-        "treeHash": "33a78aea20c55a78bfaf1ed2c03c5f08661334801ee1c1fd22b5ab02e9447314",
-        "sdkRecordHash": "3409af28d5f4cd6fd9efc071ec7a4b0c87bca0c864ab4edf7a8157b4ff1100cc",
+        "installedDigest": "a781fe048bb183d2860a48badc5b78afbf553a410a20d0bd4f2aa8a0a556ceee",
+        "treeHash": "a781fe048bb183d2860a48badc5b78afbf553a410a20d0bd4f2aa8a0a556ceee",
+        "sdkRecordHash": "258e80d42537ba9544dbe0d6807af9f977852678ed14d93215fa03e68d8ac47b",
         "notices": [
           {
             "path": "LICENSE",
@@ -1813,13 +1821,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/recall"
         },
-        "installedDigest": "3b6b46b38756e6ca37a343e8395326b56beeceb0ea0fe63cfb61f4ef9050ecb9",
-        "treeHash": "3b6b46b38756e6ca37a343e8395326b56beeceb0ea0fe63cfb61f4ef9050ecb9",
-        "sdkRecordHash": "7f9ac4bbe824bd2cd9ff923c1ec64754f75e5e338b2deb281090f4c2caebcfc7",
+        "installedDigest": "e07a44c83b6945ea9cd9f01d5387d0811f40a8c4ca791b50572002ac89af9be1",
+        "treeHash": "e07a44c83b6945ea9cd9f01d5387d0811f40a8c4ca791b50572002ac89af9be1",
+        "sdkRecordHash": "d17ea42b80094fa047433488da69d1f1c9dd10354a9d5efa4b48aea5596d0c84",
         "notices": [
           {
             "path": "LICENSE",
@@ -1840,13 +1848,40 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/reflect"
         },
-        "installedDigest": "b5b933a2f3d7906ed9ee886002629399721b8b65530a29b1e83efda97275e753",
-        "treeHash": "b5b933a2f3d7906ed9ee886002629399721b8b65530a29b1e83efda97275e753",
-        "sdkRecordHash": "e2eb5286ef64588166aa0ab038296f70e9280df33ccf6fbb1f7a5f2871ba5fa8",
+        "installedDigest": "dc4eaba44045a15dbd9b390a984bdef9099e149b20b126445869a974f7447dbe",
+        "treeHash": "dc4eaba44045a15dbd9b390a984bdef9099e149b20b126445869a974f7447dbe",
+        "sdkRecordHash": "4450f4f721c0e567702896556195206ff4134dffe8428b159b072253864f5645",
+        "notices": [
+          {
+            "path": "LICENSE",
+            "text": "MIT License\n\nCopyright (c) 2026 Lauren Tan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+            "sha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e"
+          }
+        ],
+        "centralizedNotices": []
+      },
+      "reframe": {
+        "kind": "external",
+        "sourceId": "source-1",
+        "origin": {
+          "kind": "path",
+          "path": "skills/reframe"
+        },
+        "declaredName": "reframe",
+        "provenance": {
+          "kind": "git",
+          "remote": "https://github.com/backnotprop/pstack.git",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
+          "ref": "main",
+          "path": "skills/reframe"
+        },
+        "installedDigest": "cf7421be24ad7036e3d21e634978993f016d70e2a48e0f39912a7960b0ab9518",
+        "treeHash": "cf7421be24ad7036e3d21e634978993f016d70e2a48e0f39912a7960b0ab9518",
+        "sdkRecordHash": "7d9a344185621d6cce2bc5034984913299163ae263d91968ea60a9ae3ca2a94d",
         "notices": [
           {
             "path": "LICENSE",
@@ -1867,7 +1902,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/setup-pstack"
         },
@@ -1894,13 +1929,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/sharpen"
         },
-        "installedDigest": "3e940b7bf3f53ac1858d362b2019f48c2bd049f54562f05172752f1bdcac72e4",
-        "treeHash": "3e940b7bf3f53ac1858d362b2019f48c2bd049f54562f05172752f1bdcac72e4",
-        "sdkRecordHash": "c3b8c2a0ede82142470ebdd134dcdef35057eda10c8c39dc8aaf61199d5b3121",
+        "installedDigest": "fa9a8b69ca149de5466ce43cb670445762e8af3d94714860f306a015131d5104",
+        "treeHash": "fa9a8b69ca149de5466ce43cb670445762e8af3d94714860f306a015131d5104",
+        "sdkRecordHash": "da6f5f3943528090071f134e432802720b60f37417f9e320da86201388849334",
         "notices": [
           {
             "path": "LICENSE",
@@ -1921,13 +1956,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/show-me-your-work"
         },
-        "installedDigest": "95fc95ec92c23c574163933d6d6678bdd7765ba3c5e12130b47e7caf926261e3",
-        "treeHash": "95fc95ec92c23c574163933d6d6678bdd7765ba3c5e12130b47e7caf926261e3",
-        "sdkRecordHash": "d10721f5165e708330f22d6008977c0de7e09221c6c739734553e0c596998ecc",
+        "installedDigest": "12df47f858fcb4200bf288dc8bec02f74b7b3066590e84edb525c28a086ebfdb",
+        "treeHash": "12df47f858fcb4200bf288dc8bec02f74b7b3066590e84edb525c28a086ebfdb",
+        "sdkRecordHash": "b7d85afbd1cdfb1a724d971c5537bcb10572fb7509ba9139ee400477a28f0fb8",
         "notices": [
           {
             "path": "LICENSE",
@@ -1948,13 +1983,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/statechart"
         },
-        "installedDigest": "534ed198324dc7ae8eea823c76f1e768f5c9a404abc158fe7d50f3cb80d6bd21",
-        "treeHash": "752c395bdf26625ce2db03b0ba2e4d9470243b9877d91e8e6dfc2fcff91b5505",
-        "sdkRecordHash": "288dadf779948408541c58e00f1856a52ab4917ec3d79d2290e4d12ec87088c9",
+        "installedDigest": "3db6b761beb8e588ea84dc6a97e9728cd6194395ea43bfa8a3b92a97e0c9051d",
+        "treeHash": "4a1b1148638e8c7b99c0fb55c8089e34cffe89a3b61b6b8da04a36f4f97283ab",
+        "sdkRecordHash": "3d18aa94ce3b7b146b3dcf00ea185b7ba5cf4adf86b0e08e6cc2a86a40eb0be3",
         "notices": [
           {
             "path": "LICENSE",
@@ -1975,13 +2010,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/swarm"
         },
-        "installedDigest": "6d3aa1d1c644ecab18e11921e58039a29c56973b0ca8dbd475ee601b9314e063",
-        "treeHash": "6d3aa1d1c644ecab18e11921e58039a29c56973b0ca8dbd475ee601b9314e063",
-        "sdkRecordHash": "88a1b1e63cf05e746e634db2bd87f9c97a703f84f92778534fc9a9246d55c363",
+        "installedDigest": "7b5aae5a3cb6d4134f9fd8892a108b8cd401ac1c9c58c2f008c4794aada830eb",
+        "treeHash": "7b5aae5a3cb6d4134f9fd8892a108b8cd401ac1c9c58c2f008c4794aada830eb",
+        "sdkRecordHash": "7d598eadc7e04e7cdf39f9a5455daf3e5d8cf29ec253564b802a8d4afe700a8e",
         "notices": [
           {
             "path": "LICENSE",
@@ -2002,13 +2037,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/tdd"
         },
-        "installedDigest": "78cdecd92f520b9b44b2d9c425869c0a7a9ed32b42fb18576091c15bea098da0",
-        "treeHash": "78cdecd92f520b9b44b2d9c425869c0a7a9ed32b42fb18576091c15bea098da0",
-        "sdkRecordHash": "8c6fcf60913804c4c7018681a8ec1bf04580466dde33228c690c7cb21a9316b7",
+        "installedDigest": "6cd0078ef8bb683c17a6b0fbb8d9352278d475fd509cdf81957d69e899410245",
+        "treeHash": "6cd0078ef8bb683c17a6b0fbb8d9352278d475fd509cdf81957d69e899410245",
+        "sdkRecordHash": "d37a5985c6c22e90b9c9b0b38d9f1cd2b9325c4c9882c19482f1d6d81853199f",
         "notices": [
           {
             "path": "LICENSE",
@@ -2029,13 +2064,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/teach"
         },
-        "installedDigest": "20fa39e057f23f0a722289ca6bd2fe9fc9779a986088f7b0dd952e8e453e0c02",
-        "treeHash": "20fa39e057f23f0a722289ca6bd2fe9fc9779a986088f7b0dd952e8e453e0c02",
-        "sdkRecordHash": "bbad6b31718c84103382a9231e5a2bb0be4d08d2d7437e5c0ac48b6ce81375d2",
+        "installedDigest": "b1bff3bc010bbdb35946a7c618a746c8472ef1b54e9164a84c424db901f63ca0",
+        "treeHash": "b1bff3bc010bbdb35946a7c618a746c8472ef1b54e9164a84c424db901f63ca0",
+        "sdkRecordHash": "1c575064034f7d6a665bca00de711393030b9376e7ce0ef224c06333b97278fc",
         "notices": [
           {
             "path": "LICENSE",
@@ -2056,13 +2091,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/technical-writing"
         },
-        "installedDigest": "c3235ec59c2db65b5cb301d44cd6dd52c777c2cdee48e3ca776132bb324a6327",
-        "treeHash": "c3235ec59c2db65b5cb301d44cd6dd52c777c2cdee48e3ca776132bb324a6327",
-        "sdkRecordHash": "618e35ae625821a0b35f8a86ec2a030dc445071b6ab717488f90d4c4724fd313",
+        "installedDigest": "1e7b337131850ab641d8a37abf8cba081c88dac0234f4ac13c71bb2343e573dc",
+        "treeHash": "1e7b337131850ab641d8a37abf8cba081c88dac0234f4ac13c71bb2343e573dc",
+        "sdkRecordHash": "949ffff698228413199fe6ea72b64d77c29a3ffdd9ad86bbc018ab28b69427e4",
         "notices": [
           {
             "path": "LICENSE",
@@ -2083,13 +2118,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/typescript-best-practices"
         },
-        "installedDigest": "6aa91014366d8957874e3c85d03d6d9069e7a031edc7ee4ce3f345227aef0e93",
-        "treeHash": "6aa91014366d8957874e3c85d03d6d9069e7a031edc7ee4ce3f345227aef0e93",
-        "sdkRecordHash": "aebfa3c86c6665cf0a710cf935243c7fdd6bad302845c3e35bc61ec4dbea230e",
+        "installedDigest": "9b33d46377f206e13b023e5d8330faab906b8dc0cda56ae3ee5129e81fd515c5",
+        "treeHash": "9b33d46377f206e13b023e5d8330faab906b8dc0cda56ae3ee5129e81fd515c5",
+        "sdkRecordHash": "d010cdda345f5b12f0d2f2f1a48a50c8929d0742d9d517ca39d721cec595fcde",
         "notices": [
           {
             "path": "LICENSE",
@@ -2110,13 +2145,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/unslop"
         },
-        "installedDigest": "a48a9d3caaecbdf85763691addeeac81f7a621d49551aeef32605a21b98973c7",
-        "treeHash": "a48a9d3caaecbdf85763691addeeac81f7a621d49551aeef32605a21b98973c7",
-        "sdkRecordHash": "2266fd42d159d1670c2f66ff18272ba8ab681031e212b6817f3a4e051d857386",
+        "installedDigest": "9300d318b1b4269258c448775baccba15acfd970b90c927191f7321ffe0844ed",
+        "treeHash": "9300d318b1b4269258c448775baccba15acfd970b90c927191f7321ffe0844ed",
+        "sdkRecordHash": "335aa3553fa7ad1533d4100a387e178a17e841cc77e4e170a1788179352cf7dd",
         "notices": [
           {
             "path": "LICENSE",
@@ -2137,13 +2172,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568",
+          "commit": "942df8d2113ac7fb8197b0a648956b9e4165943a",
           "ref": "main",
           "path": "skills/why"
         },
-        "installedDigest": "59628296c60c1321fca9a588e02254127c37516fa6da8502010fb18be0356b77",
-        "treeHash": "59628296c60c1321fca9a588e02254127c37516fa6da8502010fb18be0356b77",
-        "sdkRecordHash": "d5ff097a86770fad7e8979b4c4597cfe5f26528298122aab8f0760a5b1ea9fbf",
+        "installedDigest": "005b9bd2ab74238f41c44aed9e360128da164e4887334bada5a903c581d6adde",
+        "treeHash": "005b9bd2ab74238f41c44aed9e360128da164e4887334bada5a903c581d6adde",
+        "sdkRecordHash": "b323ae9ca978d7c732c46a58f9537a29b5388459bf5ef0e93d4c11d33356aa83",
         "notices": [
           {
             "path": "LICENSE",
