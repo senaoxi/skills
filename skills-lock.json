@@ -159,12 +159,20 @@
       "computedHash": "db76bb1fb48014940b1f21d042077e85e0b317427e8184306b224414bd258c98",
       "installMode": "copy"
     },
+    "no-prose": {
+      "source": "backnotprop/pstack",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/no-prose/SKILL.md",
+      "computedHash": "688a97aec81540eb19c38c1824ea437eb0a0f7aa0e1b83c509ba2ceae5119466",
+      "installMode": "copy"
+    },
     "poteto-help": {
       "source": "backnotprop/pstack",
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/poteto-help/SKILL.md",
-      "computedHash": "5a0749ed1b623b3511a6e598d700c73d0fe9e7296046bb3d0c54bede27d4e4da",
+      "computedHash": "d95e8fa6883e0ccfedfacc036567d7adbc11d2f68d2e31b4aee29b0cf5741587",
       "installMode": "copy"
     },
     "poteto-mode": {
@@ -172,7 +180,7 @@
       "ref": "main",
       "sourceType": "github",
       "skillPath": "skills/poteto-mode/SKILL.md",
-      "computedHash": "6ace468621316e37dd358d69839fe7f77f210ca5a94ed5dd0ad615c15a654247",
+      "computedHash": "f7b548a33bad653d023e036a12c522b6730686323f5971fe0410537deb25e3d6",
       "installMode": "copy"
     },
     "principle-attack-the-premise": {
@@ -504,7 +512,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/architect"
         },
@@ -531,7 +539,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/arena"
         },
@@ -558,7 +566,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/automate-me"
         },
@@ -585,7 +593,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/benchmark-checklist"
         },
@@ -612,7 +620,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/blast-radius"
         },
@@ -639,7 +647,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/bro"
         },
@@ -666,7 +674,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/correct"
         },
@@ -693,7 +701,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/create-formal-verification-skill"
         },
@@ -720,7 +728,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/create-verification-skill"
         },
@@ -747,7 +755,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/figure-it-out"
         },
@@ -774,7 +782,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/how"
         },
@@ -801,7 +809,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/in-your-own-words"
         },
@@ -828,7 +836,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/interrogate"
         },
@@ -855,7 +863,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/ketchup"
         },
@@ -882,7 +890,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/ketchup-video"
         },
@@ -909,7 +917,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/maintain-formal-verification-skill"
         },
@@ -936,7 +944,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/maintain-verification-skill"
         },
@@ -963,7 +971,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/make-bot-ui"
         },
@@ -1092,13 +1100,40 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/no-comments"
         },
         "installedDigest": "c313e4486364a520ec9f39dbf7d37a6e0720a8c8412457e770882ee42dfc54f2",
         "treeHash": "c313e4486364a520ec9f39dbf7d37a6e0720a8c8412457e770882ee42dfc54f2",
         "sdkRecordHash": "92f94e126a44bf2aba0ab8cc7d93ae451b4cd3aa16f686b7510342b167748d0e",
+        "notices": [
+          {
+            "path": "LICENSE",
+            "text": "MIT License\n\nCopyright (c) 2026 Lauren Tan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+            "sha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e"
+          }
+        ],
+        "centralizedNotices": []
+      },
+      "no-prose": {
+        "kind": "external",
+        "sourceId": "source-1",
+        "origin": {
+          "kind": "path",
+          "path": "skills/no-prose"
+        },
+        "declaredName": "no-prose",
+        "provenance": {
+          "kind": "git",
+          "remote": "https://github.com/backnotprop/pstack.git",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
+          "ref": "main",
+          "path": "skills/no-prose"
+        },
+        "installedDigest": "219df1a63bf30b77d7e6137a5b620f2e64cffd5f9bf51e5514ba935e02fc59c2",
+        "treeHash": "219df1a63bf30b77d7e6137a5b620f2e64cffd5f9bf51e5514ba935e02fc59c2",
+        "sdkRecordHash": "832202f1730352c8c20c8d571444e84d3194149e80b6a271a512bc79659439bb",
         "notices": [
           {
             "path": "LICENSE",
@@ -1119,13 +1154,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/poteto-help"
         },
-        "installedDigest": "13370b1cc1cddf2123fe4486a1db38ef2c66259c341d6672e9a9aa8c689bb62a",
-        "treeHash": "13370b1cc1cddf2123fe4486a1db38ef2c66259c341d6672e9a9aa8c689bb62a",
-        "sdkRecordHash": "6091f1d3f6a3a6e65f09b5edbb1f484749f5ce8c6acd36e2e7d2673a1d8628bc",
+        "installedDigest": "a4e18f63c888259c7d881b6eac76b16ce3ff1dbd427d4f0a3b72e6ad3776dd22",
+        "treeHash": "a4e18f63c888259c7d881b6eac76b16ce3ff1dbd427d4f0a3b72e6ad3776dd22",
+        "sdkRecordHash": "31cc888e0b7e418bf42a6b700b53573a5cbf7c75119adca9b4ed1b9d845f2558",
         "notices": [
           {
             "path": "LICENSE",
@@ -1146,13 +1181,13 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/poteto-mode"
         },
-        "installedDigest": "078feff03e0d89533bc6b6c9e721010a48ead3b18ab4639f3a3cc0ef4b4cce6d",
-        "treeHash": "aa8329090e4bd37ba3d10636ba96b95823097d132af3be016e2940939bea7383",
-        "sdkRecordHash": "4055f4caba6192dd8c4ac5112a8b9d79f75c36816e151e775162a609ec13f54f",
+        "installedDigest": "8eb2997540bf91e8fcbcb36ebca78aeca61c978f642c42c8cb8736cbcf91b2e4",
+        "treeHash": "f69f56123210850b68fa3a5ba515658586ad18680766d944fa86254be3205be1",
+        "sdkRecordHash": "3cbd73247f7f57e4c2cc7672e2c83c14bc7947fc16fc53ae5601456164283998",
         "notices": [
           {
             "path": "LICENSE",
@@ -1173,7 +1208,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-attack-the-premise"
         },
@@ -1200,7 +1235,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-boundary-discipline"
         },
@@ -1227,7 +1262,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-build-the-lever"
         },
@@ -1254,7 +1289,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-encode-lessons-in-structure"
         },
@@ -1281,7 +1316,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-exhaust-the-design-space"
         },
@@ -1308,7 +1343,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-experience-first"
         },
@@ -1335,7 +1370,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-explain-the-number"
         },
@@ -1362,7 +1397,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-fix-root-causes"
         },
@@ -1389,7 +1424,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-foundational-thinking"
         },
@@ -1416,7 +1451,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-guard-the-context-window"
         },
@@ -1443,7 +1478,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-laziness-protocol"
         },
@@ -1470,7 +1505,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-make-operations-idempotent"
         },
@@ -1497,7 +1532,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-migrate-callers-then-delete-legacy-apis"
         },
@@ -1524,7 +1559,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-minimize-reader-load"
         },
@@ -1551,7 +1586,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-model-the-domain"
         },
@@ -1578,7 +1613,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-never-block-on-the-human"
         },
@@ -1605,7 +1640,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-outcome-oriented-execution"
         },
@@ -1632,7 +1667,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-prove-it-works"
         },
@@ -1659,7 +1694,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-redesign-from-first-principles"
         },
@@ -1686,7 +1721,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-separate-before-serializing-shared-state"
         },
@@ -1713,7 +1748,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-sequence-verifiable-units"
         },
@@ -1740,7 +1775,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-subtract-before-you-add"
         },
@@ -1767,7 +1802,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-test-behavior-not-implementation"
         },
@@ -1794,7 +1829,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/principle-type-system-discipline"
         },
@@ -1821,7 +1856,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/recall"
         },
@@ -1848,7 +1883,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/reflect"
         },
@@ -1875,7 +1910,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/reframe"
         },
@@ -1902,7 +1937,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/setup-pstack"
         },
@@ -1929,7 +1964,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/sharpen"
         },
@@ -1956,7 +1991,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/show-me-your-work"
         },
@@ -1983,7 +2018,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/statechart"
         },
@@ -2010,7 +2045,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/swarm"
         },
@@ -2037,7 +2072,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/tdd"
         },
@@ -2064,7 +2099,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/teach"
         },
@@ -2091,7 +2126,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/technical-writing"
         },
@@ -2118,7 +2153,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/typescript-best-practices"
         },
@@ -2145,7 +2180,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/unslop"
         },
@@ -2172,7 +2207,7 @@
         "provenance": {
           "kind": "git",
           "remote": "https://github.com/backnotprop/pstack.git",
-          "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "commit": "078ec1c5ded3cb9cf14923e2353443af352ba733",
           "ref": "main",
           "path": "skills/why"
         },
